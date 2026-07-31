@@ -103,7 +103,7 @@
 
 ## 在线阅读
 
-📖 **[在线阅读本书](https://yourusername.github.io/personal-reality-development-scaffold/)**
+📖 **[在线阅读本书](https://liamamilin.github.io/Personal-Reality-Development-Scaffold/)**
 
 ## 本地构建
 

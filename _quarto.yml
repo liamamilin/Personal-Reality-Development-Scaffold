@@ -6,6 +6,7 @@ book:
   subtitle: "Personal Reality Development Scaffold"
   author: "Milin"
   date: "2026-07-30"
+  site-url: "https://liamamilin.github.io/Personal-Reality-Development-Scaffold/"
   chapters:
     - index.qmd
     - part: "导论"
