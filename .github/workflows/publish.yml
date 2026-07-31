@@ -19,10 +19,8 @@ jobs:
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
-      - name: Render Book
-        uses: quarto-dev/quarto-actions/render@v2
-        with:
-          path: .
+      - name: Render Book (HTML only)
+        run: quarto render --to html
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
