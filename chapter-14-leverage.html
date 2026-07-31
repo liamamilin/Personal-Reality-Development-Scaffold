@@ -1,0 +1,1488 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>15&nbsp; 杠杆——一次投入怎样产生多次结果（Leverage: How One Input Produces Multiple Outputs） – 个人现实发展脚手架</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./chapter-15-organization.html" rel="next">
+<link href="./chapter-13-accumulation.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-683d4e0d048b158eada5e8077d4cc262.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-27332f4fd0b2a56405d42df7c190b189.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-683d4e0d048b158eada5e8077d4cc262.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chapter-14-leverage.html">第四部 扩张</a></li><li class="breadcrumb-item"><a href="./chapter-14-leverage.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">杠杆——一次投入怎样产生多次结果（Leverage: How One Input Produces Multiple Outputs）</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">个人现实发展脚手架</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">前言</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">导论</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-01-why-scaffold.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">个人现实发展为什么需要脚手架（Why Personal Reality Development Needs a Scaffold）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-02-panorama.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">全景图——一个人的现实结果怎样生成（Panorama: How a Person’s Reality Outcomes Are Generated）</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">第一部 环境</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-03-field.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">场域——时代、地理、制度、市场、技术、文化与偶然（Field: Era, Geography, Institution, Market, Technology, Culture and Contingency）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-04-game.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">赛局——准入、目标、玩家、规则、计分、分配、流动与退出（Game: Access, Goal, Players, Rules, Scoring, Distribution, Mobility and Exit）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-05-game-selection.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">选局——为什么选对赛局比局内优化更重要（Game Selection: Why Choosing the Right Game Matters More Than Playing Hard）</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">第二部 个人</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-06-subsistence.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">存续——一切发展首先依赖系统可运行（Subsistence: All Development Requires the System to Be Running）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-07-cognition.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">认知——形成可用于行动的现实模型（Cognition: Building Actionable Models of Reality）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-08-agency.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">能动——从知道走向真正发起行动（Agency: From Knowing to Actually Acting）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-09-capability.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">能力——从知识和技能到稳定交付（Capability: From Knowledge and Skill to Reliable Delivery）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-10-governance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">统筹——方向、配置、风险与更新（Governance: Direction, Allocation, Risk and Renewal）</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">第三部 价值转化</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-11-creation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">创造——从忙碌和产出到真实价值（Creation: From Busyness and Output to Real Value）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-12-capture.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">获取——为什么价值创造者不一定获得价值（Capture: Why Value Creators Don’t Necessarily Receive Value）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-13-accumulation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">积累——怎样让本轮结果进入下一轮起点（Accumulation: How to Make This Round’s Results Enter the Next Round’s Starting Point）</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">第四部 扩张</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-14-leverage.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">杠杆——一次投入怎样产生多次结果（Leverage: How One Input Produces Multiple Outputs）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-15-organization.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">组织——怎样把多人变成持续集体行动（Organization: How to Turn Multiple Actors into Sustained Collective Action）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-16-position.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">位置——结构节点怎样决定信息、资源与机会（Position: How Structural Nodes Determine Information, Resources and Opportunities）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-17-influence.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">影响——从被看见走向改变选择、资源和规则（Influence: From Being Seen to Changing Choices, Resources and Rules）</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">第五部 运行动力</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-18-strategic-interaction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">战略互动——行动者、依赖、预期与策略（Strategic Interaction: Actors, Dependence, Expectations and Strategy）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-19-interaction-modes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">五种互动模式——协调、交换、合作、竞争与冲突（Five Interaction Modes: Coordination, Exchange, Cooperation, Competition and Conflict）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-20-time-dynamics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">21</span>&nbsp; <span class="chapter-title">时间动力——顺序、滞后、复利、衰减与路径（Time Dynamics: Sequence, Horizon, Rhythm, Lag, Compound, Decay and Path）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-21-windows-and-transitions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">22</span>&nbsp; <span class="chapter-title">窗口与转型——什么时候进入、放大、离开与重建（Windows and Transitions: When to Enter, Scale, Leave and Rebuild）</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true">
+ <span class="menu-text">第六部 资本</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-22-capital-not-money.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">23</span>&nbsp; <span class="chapter-title">资本不是钱——可再投入的持久存量（Capital Is Not Money: Durable Stock That Can Be Reinvested）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-23-internal-capital.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">24</span>&nbsp; <span class="chapter-title">内生资本——生机、知识与技能（Internal Capital: Vitality, Knowledge and Skills）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-24-external-capital.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">25</span>&nbsp; <span class="chapter-title">外部资本——财力、网络与声誉（External Capital: Financial Resources, Networks and Reputation）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-25-externalized-capital.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">26</span>&nbsp; <span class="chapter-title">外化资本——结构与权利（Externalized Capital: Structure and Rights）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-26-capital-portfolio.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">27</span>&nbsp; <span class="chapter-title">资本组合——转化、协同、锁定与盘点（Capital Portfolio: Conversion, Synergy, Lock-in and Inventory）</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true">
+ <span class="menu-text">第七部 结构成果</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-27-security.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">28</span>&nbsp; <span class="chapter-title">安全——让失败不再等于彻底出局（Security: Making Failure Non-terminal）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-28-career.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">29</span>&nbsp; <span class="chapter-title">事业——形成持续创造、获取和积累价值的稳定运行结构（Career: A Stable Structure for Continuous Value Creation, Capture and Accumulation）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-29-wealth.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">30</span>&nbsp; <span class="chapter-title">财富——从收入、财力到总体经济控制状态（Wealth: From Income and Financial Power to Overall Economic Control）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-30-status.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">31</span>&nbsp; <span class="chapter-title">地位——群体排序、认可与象征结构（Status: Group Ranking, Recognition and Symbolic Structure）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-31-power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">32</span>&nbsp; <span class="chapter-title">权力——改变资源、准入、决策和规则的能力（Power: The Capacity to Change Resources, Access, Decisions and Rules）</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true">
+ <span class="menu-text">第八部 人生评价</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-9" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-32-wellbeing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">33</span>&nbsp; <span class="chapter-title">福祉——生活是否真的过得更好（Wellbeing: Is Life Actually Getting Better）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-33-autonomy.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">34</span>&nbsp; <span class="chapter-title">自主——是否拥有实际选项、拒绝与退出（Autonomy: Having Real Options, Refusal and Exit）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-34-meaning.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">35</span>&nbsp; <span class="chapter-title">意义——为什么这条路值得投入（Meaning: Why This Path Is Worth Investing In）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-35-dignity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">36</span>&nbsp; <span class="chapter-title">尊严——不能被其他收益任意补偿的底线（Dignity: The Floor That Cannot Be Arbitrarily Compensated）</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true">
+ <span class="menu-text">第九部 综合应用</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-10" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-36-bottleneck-diagnosis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">37</span>&nbsp; <span class="chapter-title">瓶颈诊断——一个人究竟卡在哪里（Bottleneck Diagnosis: Where Exactly Is a Person Stuck）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-37-game-diagnosis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">38</span>&nbsp; <span class="chapter-title">赛局诊断——是否应该进入、坚持、转型或退出（Game Diagnosis: Should You Enter, Persist, Adjust, Transition, or Exit）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-38-capital-diagnosis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">39</span>&nbsp; <span class="chapter-title">资本诊断——拥有、可调动、可迁移与可复利（Capital Diagnosis: What You Have, Can Deploy, Can Transfer, and Can Compound）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-39-life-portfolio.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">40</span>&nbsp; <span class="chapter-title">人生组合——安全、事业、财富、地位与权力怎样配置（Life Portfolio: How to Configure Security, Career, Wealth, Status, and Power）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-40-writing-career.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">41</span>&nbsp; <span class="chapter-title">完整案例——把写作从低收入活动建设为事业（Complete Case: Building Writing from a Low-Income Activity into a Career）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-41-career-transition.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">42</span>&nbsp; <span class="chapter-title">完整案例——求职、辞职与职业转型（Complete Case: Job Seeking, Resignation and Career Transition）</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-42-relationships.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">43</span>&nbsp; <span class="chapter-title">完整案例——关系、家庭与长期合作（Complete Case: Relationships, Family and Long-term Cooperation）</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-43-conclusion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">44</span>&nbsp; <span class="chapter-title">成为自己生活的真实行动主体（Becoming the Real Actor of Your Own Life）</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix-a-terminology.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">45</span>&nbsp; <span class="chapter-title">附录 A 完整术语表（Appendix A: Complete Terminology Table）</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix-b-boundary-index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">46</span>&nbsp; <span class="chapter-title">附录 B 概念边界索引（Appendix B: Concept Boundary Index）</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix-c-diagnosis-table.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">47</span>&nbsp; <span class="chapter-title">附录 C 个人现实发展诊断表（Appendix C: Personal Reality Development Diagnostic Checklist）</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix-d-game-card.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">48</span>&nbsp; <span class="chapter-title">附录 D 赛局卡（Appendix D: Game Card）</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix-e-strategic-interaction-card.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">49</span>&nbsp; <span class="chapter-title">战略互动卡（Strategic Interaction Card）</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix-f-capital-inventory.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">50</span>&nbsp; <span class="chapter-title">资本盘点表（Capital Inventory）</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix-g-time-review.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">51</span>&nbsp; <span class="chapter-title">时间与轨迹审查表（Time &amp; Trajectory Review）</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix-h-memory-summary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">52</span>&nbsp; <span class="chapter-title">最短记忆总表（Shortest Memory Summary）</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#本章要解决的问题" id="toc-本章要解决的问题" class="nav-link active" data-scroll-target="#本章要解决的问题"><span class="header-section-number">15.1</span> 本章要解决的问题</a></li>
+  <li><a href="#为什么旧解释不够" id="toc-为什么旧解释不够" class="nav-link" data-scroll-target="#为什么旧解释不够"><span class="header-section-number">15.2</span> 为什么旧解释不够</a>
+  <ul class="collapse">
+  <li><a href="#有资本就有杠杆" id="toc-有资本就有杠杆" class="nav-link" data-scroll-target="#有资本就有杠杆"><span class="header-section-number">15.2.1</span> “有资本就有杠杆”</a></li>
+  <li><a href="#用工具就是杠杆" id="toc-用工具就是杠杆" class="nav-link" data-scroll-target="#用工具就是杠杆"><span class="header-section-number">15.2.2</span> “用工具就是杠杆”</a></li>
+  <li><a href="#杠杆就是省力" id="toc-杠杆就是省力" class="nav-link" data-scroll-target="#杠杆就是省力"><span class="header-section-number">15.2.3</span> “杠杆就是省力”</a></li>
+  </ul></li>
+  <li><a href="#根概念" id="toc-根概念" class="nav-link" data-scroll-target="#根概念"><span class="header-section-number">15.3</span> 根概念</a></li>
+  <li><a href="#生成结构" id="toc-生成结构" class="nav-link" data-scroll-target="#生成结构"><span class="header-section-number">15.4</span> 生成结构</a></li>
+  <li><a href="#七类杠杆" id="toc-七类杠杆" class="nav-link" data-scroll-target="#七类杠杆"><span class="header-section-number">15.5</span> 七类杠杆</a>
+  <ul class="collapse">
+  <li><a href="#技术杠杆" id="toc-技术杠杆" class="nav-link" data-scroll-target="#技术杠杆"><span class="header-section-number">15.5.1</span> 技术杠杆</a></li>
+  <li><a href="#内容杠杆" id="toc-内容杠杆" class="nav-link" data-scroll-target="#内容杠杆"><span class="header-section-number">15.5.2</span> 内容杠杆</a></li>
+  <li><a href="#资本杠杆" id="toc-资本杠杆" class="nav-link" data-scroll-target="#资本杠杆"><span class="header-section-number">15.5.3</span> 资本杠杆</a></li>
+  <li><a href="#媒体杠杆" id="toc-媒体杠杆" class="nav-link" data-scroll-target="#媒体杠杆"><span class="header-section-number">15.5.4</span> 媒体杠杆</a></li>
+  <li><a href="#人力杠杆" id="toc-人力杠杆" class="nav-link" data-scroll-target="#人力杠杆"><span class="header-section-number">15.5.5</span> 人力杠杆</a></li>
+  <li><a href="#系统杠杆" id="toc-系统杠杆" class="nav-link" data-scroll-target="#系统杠杆"><span class="header-section-number">15.5.6</span> 系统杠杆</a></li>
+  <li><a href="#制度杠杆" id="toc-制度杠杆" class="nav-link" data-scroll-target="#制度杠杆"><span class="header-section-number">15.5.7</span> 制度杠杆</a></li>
+  </ul></li>
+  <li><a href="#资本与杠杆的边界" id="toc-资本与杠杆的边界" class="nav-link" data-scroll-target="#资本与杠杆的边界"><span class="header-section-number">15.6</span> 资本与杠杆的边界</a></li>
+  <li><a href="#杠杆放大正确也放大错误" id="toc-杠杆放大正确也放大错误" class="nav-link" data-scroll-target="#杠杆放大正确也放大错误"><span class="header-section-number">15.7</span> 杠杆放大正确，也放大错误</a></li>
+  <li><a href="#杠杆的约束与风险" id="toc-杠杆的约束与风险" class="nav-link" data-scroll-target="#杠杆的约束与风险"><span class="header-section-number">15.8</span> 杠杆的约束与风险</a>
+  <ul class="collapse">
+  <li><a href="#价值验证" id="toc-价值验证" class="nav-link" data-scroll-target="#价值验证"><span class="header-section-number">15.8.1</span> 价值验证</a></li>
+  <li><a href="#维护成本" id="toc-维护成本" class="nav-link" data-scroll-target="#维护成本"><span class="header-section-number">15.8.2</span> 维护成本</a></li>
+  <li><a href="#所有权与控制" id="toc-所有权与控制" class="nav-link" data-scroll-target="#所有权与控制"><span class="header-section-number">15.8.3</span> 所有权与控制</a></li>
+  <li><a href="#风险集中" id="toc-风险集中" class="nav-link" data-scroll-target="#风险集中"><span class="header-section-number">15.8.4</span> 风险集中</a></li>
+  </ul></li>
+  <li><a href="#与相邻概念的边界" id="toc-与相邻概念的边界" class="nav-link" data-scroll-target="#与相邻概念的边界"><span class="header-section-number">15.9</span> 与相邻概念的边界</a>
+  <ul class="collapse">
+  <li><a href="#杠杆-资本" id="toc-杠杆-资本" class="nav-link" data-scroll-target="#杠杆-资本"><span class="header-section-number">15.9.1</span> 杠杆 ≠ 资本</a></li>
+  <li><a href="#杠杆-效率" id="toc-杠杆-效率" class="nav-link" data-scroll-target="#杠杆-效率"><span class="header-section-number">15.9.2</span> 杠杆 ≠ 效率</a></li>
+  <li><a href="#杠杆-工具" id="toc-杠杆-工具" class="nav-link" data-scroll-target="#杠杆-工具"><span class="header-section-number">15.9.3</span> 杠杆 ≠ 工具</a></li>
+  </ul></li>
+  <li><a href="#现实表现" id="toc-现实表现" class="nav-link" data-scroll-target="#现实表现"><span class="header-section-number">15.10</span> 现实表现</a>
+  <ul class="collapse">
+  <li><a href="#杠杆充分时" id="toc-杠杆充分时" class="nav-link" data-scroll-target="#杠杆充分时"><span class="header-section-number">15.10.1</span> 杠杆充分时</a></li>
+  <li><a href="#杠杆不足时" id="toc-杠杆不足时" class="nav-link" data-scroll-target="#杠杆不足时"><span class="header-section-number">15.10.2</span> 杠杆不足时</a></li>
+  <li><a href="#杠杆被伪装时" id="toc-杠杆被伪装时" class="nav-link" data-scroll-target="#杠杆被伪装时"><span class="header-section-number">15.10.3</span> 杠杆被伪装时</a></li>
+  </ul></li>
+  <li><a href="#贯穿案例独立开发者的杠杆建设" id="toc-贯穿案例独立开发者的杠杆建设" class="nav-link" data-scroll-target="#贯穿案例独立开发者的杠杆建设"><span class="header-section-number">15.11</span> 贯穿案例：独立开发者的杠杆建设</a></li>
+  <li><a href="#跨领域短例" id="toc-跨领域短例" class="nav-link" data-scroll-target="#跨领域短例"><span class="header-section-number">15.12</span> 跨领域短例</a>
+  <ul class="collapse">
+  <li><a href="#网络小说作者" id="toc-网络小说作者" class="nav-link" data-scroll-target="#网络小说作者"><span class="header-section-number">15.12.1</span> 网络小说作者</a></li>
+  <li><a href="#高能力低回报员工" id="toc-高能力低回报员工" class="nav-link" data-scroll-target="#高能力低回报员工"><span class="header-section-number">15.12.2</span> 高能力低回报员工</a></li>
+  </ul></li>
+  <li><a href="#诊断问题" id="toc-诊断问题" class="nav-link" data-scroll-target="#诊断问题"><span class="header-section-number">15.13</span> 诊断问题</a></li>
+  <li><a href="#常见错误" id="toc-常见错误" class="nav-link" data-scroll-target="#常见错误"><span class="header-section-number">15.14</span> 常见错误</a></li>
+  <li><a href="#与全书其他模块的接口" id="toc-与全书其他模块的接口" class="nav-link" data-scroll-target="#与全书其他模块的接口"><span class="header-section-number">15.15</span> 与全书其他模块的接口</a></li>
+  <li><a href="#本章记忆压缩" id="toc-本章记忆压缩" class="nav-link" data-scroll-target="#本章记忆压缩"><span class="header-section-number">15.16</span> 本章记忆压缩</a>
+  <ul class="collapse">
+  <li><a href="#生成链" id="toc-生成链" class="nav-link" data-scroll-target="#生成链"><span class="header-section-number">15.16.1</span> 生成链</a></li>
+  <li><a href="#边界" id="toc-边界" class="nav-link" data-scroll-target="#边界"><span class="header-section-number">15.16.2</span> 边界</a></li>
+  <li><a href="#最短记忆句" id="toc-最短记忆句" class="nav-link" data-scroll-target="#最短记忆句"><span class="header-section-number">15.16.3</span> 最短记忆句</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chapter-14-leverage.html">第四部 扩张</a></li><li class="breadcrumb-item"><a href="./chapter-14-leverage.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">杠杆——一次投入怎样产生多次结果（Leverage: How One Input Produces Multiple Outputs）</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">杠杆——一次投入怎样产生多次结果（Leverage: How One Input Produces Multiple Outputs）</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="本章要解决的问题" class="level2" data-number="15.1">
+<h2 data-number="15.1" class="anchored" data-anchor-id="本章要解决的问题"><span class="header-section-number">15.1</span> 本章要解决的问题</h2>
+<p>你可能有过这样的体验：一天工作十小时，产出十小时的结果；一天工作八小时，产出八小时的结果。收入和产出与劳动时间严格绑定——停下来，就没有。你已经有了稳定的技能，也能持续创造价值，但你隐约感觉这条路径有上限：一天只有二十四小时，能卖出的时间有天花板。</p>
+<p>或者另一种情况：你看到一些人似乎没有比你更努力，但他们的产出和回报远超你。他们的一份工作似乎被”复制”了很多次——写的一篇文章被十万人读到，做的一个工具被上千人使用，建的一个系统在持续运转。而你的一对工作一交付，就消失了。</p>
+<p>这些差异不是努力程度的差异，而是杠杆（Leverage）的差异。</p>
+<p>本章要回答的问题是：什么是杠杆？它和资本有什么区别？它怎样让结果不再与即时劳动一比一绑定？使用杠杆时有哪些风险和约束？</p>
+</section>
+<section id="为什么旧解释不够" class="level2" data-number="15.2">
+<h2 data-number="15.2" class="anchored" data-anchor-id="为什么旧解释不够"><span class="header-section-number">15.2</span> 为什么旧解释不够</h2>
+<section id="有资本就有杠杆" class="level3" data-number="15.2.1">
+<h3 data-number="15.2.1" class="anchored" data-anchor-id="有资本就有杠杆"><span class="header-section-number">15.2.1</span> “有资本就有杠杆”</h3>
+<p>最常见的混淆是把资本（Capital）等同于杠杆。一个人有十万块钱，被认为”有杠杆”。但资本是可投入的存量，杠杆是投入后产生的放大关系。十万块钱放在银行账户里，没有产生任何放大效果，它只是存量，不是杠杆。只有当它被投入某个结构——比如购买设备、雇佣人力、建设系统——并且产生了超出投入本身的回报时，资本才转化为杠杆。</p>
+<p>资本是弹药，杠杆是枪。有弹药不等于有放大能力。</p>
+</section>
+<section id="用工具就是杠杆" class="level3" data-number="15.2.2">
+<h3 data-number="15.2.2" class="anchored" data-anchor-id="用工具就是杠杆"><span class="header-section-number">15.2.2</span> “用工具就是杠杆”</h3>
+<p>另一种常见说法是：用了工具就有杠杆。但工具本身不是杠杆，工具是杠杆的载体。一把锤子放在工具箱里不是杠杆，只有当你用它建出超出你徒手能力的结构时，它才发挥杠杆作用。同样，一台电脑、一个软件、一个平台账号，如果不被用于产生放大效果，就只是工具，不是杠杆。</p>
+<p>杠杆不是工具的存在，而是工具被使用后产生的放大关系。</p>
+</section>
+<section id="杠杆就是省力" class="level3" data-number="15.2.3">
+<h3 data-number="15.2.3" class="anchored" data-anchor-id="杠杆就是省力"><span class="header-section-number">15.2.3</span> “杠杆就是省力”</h3>
+<p>还有一种流行的理解：杠杆是用更少的力气做更多的事。这种理解把杠杆简化为效率提升。但效率提升仍然可能是一对一的——你更快地写代码，一小时写两小时的内容，但产出仍然与时间绑定。杠杆的核心不是”更省力”，而是”一次投入，多次结果”——投入与结果之间不再是一比一的关系。</p>
+</section>
+</section>
+<section id="根概念" class="level2" data-number="15.3">
+<h2 data-number="15.3" class="anchored" data-anchor-id="根概念"><span class="header-section-number">15.3</span> 根概念</h2>
+<blockquote class="blockquote">
+<p><strong>杠杆（Leverage）是投入与结果之间的放大关系，使一次行动能产生多次或持续的结果，从而突破个人时间与精力的线性上限。</strong></p>
+</blockquote>
+<p>定义中的关键词：</p>
+<ul>
+<li><strong>放大关系</strong>：杠杆不是物体，不是存量，而是一种关系——投入与产出之间的非线性关系。</li>
+<li><strong>一次投入，多次结果</strong>：这是杠杆的核心特征。写一篇文章被一千人读到，开发一个工具被一百人使用，建一个系统持续运转三年——这些都是杠杆。</li>
+<li><strong>突破线性上限</strong>：没有杠杆，产出与时间严格绑定。有了杠杆，产出可以脱离即时劳动。</li>
+<li><strong>不是存量，是功能</strong>：杠杆不是”拥有”的东西，而是”产生”的效果。拥有资本不等于拥有杠杆，拥有工具不等于拥有杠杆。</li>
+</ul>
+</section>
+<section id="生成结构" class="level2" data-number="15.4">
+<h2 data-number="15.4" class="anchored" data-anchor-id="生成结构"><span class="header-section-number">15.4</span> 生成结构</h2>
+<p>杠杆的生成过程是：</p>
+<pre class="text"><code>可投入存量（资本、技能、内容、关系）
+→ 选择放大载体（技术、内容、资本、媒体、人力、系统、制度）
+→ 投入并建立放大关系
+→ 一次投入产生多次或持续结果
+→ 杠杆成立
+→ 维护或衰减</code></pre>
+<p>这个过程中有几个关键断点：</p>
+<ol type="1">
+<li><strong>存量到关系</strong>：拥有资本、技能或内容不等于有杠杆。只有当它们被投入某个载体并产生放大效果时，才形成杠杆。</li>
+<li><strong>载体到放大</strong>：选择了载体不等于自动产生放大。载体需要被正确使用，需要匹配需求和环境。</li>
+<li><strong>放大到持续</strong>：一次放大不等于持续放大。杠杆需要维护，否则衰减。</li>
+</ol>
+</section>
+<section id="七类杠杆" class="level2" data-number="15.5">
+<h2 data-number="15.5" class="anchored" data-anchor-id="七类杠杆"><span class="header-section-number">15.5</span> 七类杠杆</h2>
+<section id="技术杠杆" class="level3" data-number="15.5.1">
+<h3 data-number="15.5.1" class="anchored" data-anchor-id="技术杠杆"><span class="header-section-number">15.5.1</span> 技术杠杆</h3>
+<p>技术杠杆是通过代码、工具和自动化系统产生的放大。写一个程序，它可以被无数次运行；建一个自动化流程，它可以持续处理任务而不需要人工干预。</p>
+<p>技术杠杆的特征是：边际成本极低，一旦建成，复制和运行的成本接近零。但建设成本可能很高，且需要持续维护。</p>
+</section>
+<section id="内容杠杆" class="level3" data-number="15.5.2">
+<h3 data-number="15.5.2" class="anchored" data-anchor-id="内容杠杆"><span class="header-section-number">15.5.2</span> 内容杠杆</h3>
+<p>内容杠杆是通过可复制的内容产生的放大。一篇文章、一本书、一个视频、一门课程——它们被创作一次，可以被消费多次。</p>
+<p>内容杠杆的特征是：创作是一次性的，但分发可以持续。它的上限取决于内容的生命力和分发渠道。</p>
+</section>
+<section id="资本杠杆" class="level3" data-number="15.5.3">
+<h3 data-number="15.5.3" class="anchored" data-anchor-id="资本杠杆"><span class="header-section-number">15.5.3</span> 资本杠杆</h3>
+<p>资本杠杆是通过资金投入产生的放大。投资、雇佣、采购设备——这些都需要先投入资本，然后获得超出投入的回报。</p>
+<p>资本杠杆的特征是：需要先有存量，且回报不确定。它放大正确决策的收益，也放大错误决策的损失。</p>
+</section>
+<section id="媒体杠杆" class="level3" data-number="15.5.4">
+<h3 data-number="15.5.4" class="anchored" data-anchor-id="媒体杠杆"><span class="header-section-number">15.5.4</span> 媒体杠杆</h3>
+<p>媒体杠杆是通过传播渠道产生的放大。一个社交平台账号、一个播客、一个通讯——它们把信息传递给大量受众。</p>
+<p>媒体杠杆的特征是：覆盖面广，传播速度快。但它的效果取决于受众信任和注意力，不是简单的”发得多就有效”。</p>
+</section>
+<section id="人力杠杆" class="level3" data-number="15.5.5">
+<h3 data-number="15.5.5" class="anchored" data-anchor-id="人力杠杆"><span class="header-section-number">15.5.5</span> 人力杠杆</h3>
+<p>人力杠杆是通过他人的劳动产生的放大。雇佣、委托、协作——让他人分担工作，使总产出超过个人能力上限。</p>
+<p>人力杠杆的特征是：需要管理和协调成本。它不是简单的”加人”，而是通过组织和分工产生集体产出。</p>
+</section>
+<section id="系统杠杆" class="level3" data-number="15.5.6">
+<h3 data-number="15.5.6" class="anchored" data-anchor-id="系统杠杆"><span class="header-section-number">15.5.6</span> 系统杠杆</h3>
+<p>系统杠杆是通过已沉淀的流程、代码、数据和组织机制产生的放大。一个运转的业务系统、一套标准化的工作流程、一个数据管道——它们在不依赖个人持续投入的情况下持续产出。</p>
+<p>系统杠杆的特征是：建设周期长，但一旦建成，可以持续运转。它是能力外化为结构的结果。</p>
+</section>
+<section id="制度杠杆" class="level3" data-number="15.5.7">
+<h3 data-number="15.5.7" class="anchored" data-anchor-id="制度杠杆"><span class="header-section-number">15.5.7</span> 制度杠杆</h3>
+<p>制度杠杆是通过规则、准入和制度安排产生的放大。一个许可证、一个资质、一个合同条款、一个行业标准——它们通过制度力量产生持续效果。</p>
+<p>制度杠杆的特征是：依赖制度环境的稳定性。制度变化时，杠杆可能失效。</p>
+</section>
+</section>
+<section id="资本与杠杆的边界" class="level2" data-number="15.6">
+<h2 data-number="15.6" class="anchored" data-anchor-id="资本与杠杆的边界"><span class="header-section-number">15.6</span> 资本与杠杆的边界</h2>
+<p>这是扩张模块最重要的边界之一。</p>
+<p><strong>资本（Capital）是可再投入的持久存量</strong>——财力、技能、知识、网络、声誉、结构。它是”拥有”的东西，是可以计数的资源。</p>
+<p><strong>杠杆（Leverage）是投入后产生的放大关系</strong>——一次投入产生多次结果的能力。它是”产生”的效果，是投入与产出之间的非线性关系。</p>
+<p>两者的关系是：资本可以被投入以产生杠杆，但资本本身不是杠杆。十万块钱是资本，把它投入建设一个软件产品并且产品被持续使用，这才形成杠杆。</p>
+<p>常见的错误是：以为积累了资本就自动有了杠杆。实际上，资本如果不被投入正确的放大载体，就只是存量，不会产生放大效果。</p>
+</section>
+<section id="杠杆放大正确也放大错误" class="level2" data-number="15.7">
+<h2 data-number="15.7" class="anchored" data-anchor-id="杠杆放大正确也放大错误"><span class="header-section-number">15.7</span> 杠杆放大正确，也放大错误</h2>
+<p>杠杆是中性的放大机制。它不判断方向是否正确，只放大投入的效果。</p>
+<p>如果产品方向正确，技术杠杆会加速增长。如果产品方向错误，技术杠杆会加速失败——更快地投入资源，更快地发现此路不通。</p>
+<p>如果内容质量高，媒体杠杆会扩大影响。如果内容质量低，媒体杠杆会扩大负面影响。</p>
+<p>如果管理系统有效，人力杠杆会提高集体产出。如果管理系统混乱，人力杠杆会放大混乱——更多的人参与制造更多的问题。</p>
+<p>这意味着：在使用杠杆之前，需要先验证方向和价值。杠杆放大的是已有趋势，不是创造新趋势。</p>
+</section>
+<section id="杠杆的约束与风险" class="level2" data-number="15.8">
+<h2 data-number="15.8" class="anchored" data-anchor-id="杠杆的约束与风险"><span class="header-section-number">15.8</span> 杠杆的约束与风险</h2>
+<section id="价值验证" class="level3" data-number="15.8.1">
+<h3 data-number="15.8.1" class="anchored" data-anchor-id="价值验证"><span class="header-section-number">15.8.1</span> 价值验证</h3>
+<p>杠杆放大的是已验证的价值。如果价值没有被验证——产品没有人需要、内容没有人阅读、服务没有人付费——杠杆就没有可放大的对象。在没有验证价值之前就投入杠杆，是常见的资源浪费。</p>
+</section>
+<section id="维护成本" class="level3" data-number="15.8.2">
+<h3 data-number="15.8.2" class="anchored" data-anchor-id="维护成本"><span class="header-section-number">15.8.2</span> 维护成本</h3>
+<p>杠杆不是建成后就一劳永逸。技术杠杆需要维护和升级，内容杠杆需要持续更新或新内容补充，系统杠杆需要适应环境变化，人力杠杆需要持续管理。维护成本是杠杆的隐性负担。</p>
+</section>
+<section id="所有权与控制" class="level3" data-number="15.8.3">
+<h3 data-number="15.8.3" class="anchored" data-anchor-id="所有权与控制"><span class="header-section-number">15.8.3</span> 所有权与控制</h3>
+<p>杠杆的有效性往往依赖所有权和控制权。如果你使用的平台改变了规则，你的媒体杠杆可能突然失效。如果你依赖的技术被他人控制，你的技术杠杆可能受制于人。杠杆需要审查其依赖的基础设施和控制权归属。</p>
+</section>
+<section id="风险集中" class="level3" data-number="15.8.4">
+<h3 data-number="15.8.4" class="anchored" data-anchor-id="风险集中"><span class="header-section-number">15.8.4</span> 风险集中</h3>
+<p>杠杆可以集中在少数载体上——比如所有收入依赖一个平台、一个产品、一个客户。这种集中度在杠杆有效时产生高回报，在杠杆失效时产生高风险。杠杆管理需要关注集中度，建立替代和缓冲。</p>
+</section>
+</section>
+<section id="与相邻概念的边界" class="level2" data-number="15.9">
+<h2 data-number="15.9" class="anchored" data-anchor-id="与相邻概念的边界"><span class="header-section-number">15.9</span> 与相邻概念的边界</h2>
+<section id="杠杆-资本" class="level3" data-number="15.9.1">
+<h3 data-number="15.9.1" class="anchored" data-anchor-id="杠杆-资本"><span class="header-section-number">15.9.1</span> 杠杆 ≠ 资本</h3>
+<p>资本是可投入的存量，杠杆是投入后产生的放大关系。资本是”拥有”，杠杆是”产生”。拥有资本不等于拥有杠杆，只有当资本被投入并产生放大效果时，才形成杠杆。</p>
+</section>
+<section id="杠杆-效率" class="level3" data-number="15.9.2">
+<h3 data-number="15.9.2" class="anchored" data-anchor-id="杠杆-效率"><span class="header-section-number">15.9.2</span> 杠杆 ≠ 效率</h3>
+<p>效率是单位投入的产出提升，杠杆是投入与产出之间的非线性关系。效率提升仍然可以是一对一的（更快地做同样的事），杠杆则突破了一对一的绑定（一次投入，多次结果）。</p>
+</section>
+<section id="杠杆-工具" class="level3" data-number="15.9.3">
+<h3 data-number="15.9.3" class="anchored" data-anchor-id="杠杆-工具"><span class="header-section-number">15.9.3</span> 杠杆 ≠ 工具</h3>
+<p>工具是杠杆的载体，不是杠杆本身。工具放在那里不使用，不是杠杆。工具被使用并产生放大效果，才成为杠杆。</p>
+</section>
+</section>
+<section id="现实表现" class="level2" data-number="15.10">
+<h2 data-number="15.10" class="anchored" data-anchor-id="现实表现"><span class="header-section-number">15.10</span> 现实表现</h2>
+<section id="杠杆充分时" class="level3" data-number="15.10.1">
+<h3 data-number="15.10.1" class="anchored" data-anchor-id="杠杆充分时"><span class="header-section-number">15.10.1</span> 杠杆充分时</h3>
+<ul>
+<li>产出与即时劳动脱钩——一份投入可以产生多次结果</li>
+<li>收入来源不完全依赖时间出售</li>
+<li>有可复制的产品、内容、系统或渠道</li>
+<li>放大关系在持续运转，不需要每次重新投入</li>
+<li>总产出超过个人时间和精力的上限</li>
+</ul>
+</section>
+<section id="杠杆不足时" class="level3" data-number="15.10.2">
+<h3 data-number="15.10.2" class="anchored" data-anchor-id="杠杆不足时"><span class="header-section-number">15.10.2</span> 杠杆不足时</h3>
+<ul>
+<li>产出与时间严格绑定——停下来就没有</li>
+<li>所有收入来自即时劳动交换</li>
+<li>没有可复制的产品或持续运转的系统</li>
+<li>每次产出都需要重新投入等量劳动</li>
+<li>总产出受限于个人时间和精力</li>
+</ul>
+</section>
+<section id="杠杆被伪装时" class="level3" data-number="15.10.3">
+<h3 data-number="15.10.3" class="anchored" data-anchor-id="杠杆被伪装时"><span class="header-section-number">15.10.3</span> 杠杆被伪装时</h3>
+<p>有些人看起来很杠杆——有很多工具、很多平台账号、很多项目——但实际上没有产生放大效果。这种”伪杠杆”的特征是：工具很多但没有一个在持续产出、平台很多但没有一个建立了放大关系、项目很多但没有一个被验证。真正的杠杆不在于载体多少，而在于是否产生了”一次投入，多次结果”的放大关系。</p>
+</section>
+</section>
+<section id="贯穿案例独立开发者的杠杆建设" class="level2" data-number="15.11">
+<h2 data-number="15.11" class="anchored" data-anchor-id="贯穿案例独立开发者的杠杆建设"><span class="header-section-number">15.11</span> 贯穿案例：独立开发者的杠杆建设</h2>
+<p>一位独立开发者，会写代码，希望通过软件产品获得收入。他目前的模式是：接项目，写代码，交付，收钱。每一笔收入都对应一次项目交付——这是典型的一对一模式，没有杠杆。</p>
+<p>他可能建设的杠杆包括：</p>
+<p><strong>技术杠杆</strong>：开发一个可复用的软件产品，而不是每次从零开始。产品一旦建成，可以被多个客户使用，一次开发，多次销售。</p>
+<p><strong>内容杠杆</strong>：把开发经验写成文章、教程或课程。一次创作，持续被阅读和学习。</p>
+<p><strong>系统杠杆</strong>：建立自动化的部署、测试和运维流程，使产品维护不需要持续的人工投入。</p>
+<p><strong>资本杠杆</strong>：如果有积蓄，可以投入广告、外包部分工作，或者购买提高效率的工具和服务。</p>
+<p>但在使用杠杆之前，他需要先验证价值：产品是否真的有人需要？内容是否真的有人阅读？在没有验证之前投入大量资源建设杠杆，可能放大的是错误方向。</p>
+<p>同时，他需要注意杠杆的维护成本——产品需要持续更新，内容需要补充，系统需要适应变化。杠杆不是建成后就结束，而是需要持续管理。</p>
+</section>
+<section id="跨领域短例" class="level2" data-number="15.12">
+<h2 data-number="15.12" class="anchored" data-anchor-id="跨领域短例"><span class="header-section-number">15.12</span> 跨领域短例</h2>
+<section id="网络小说作者" class="level3" data-number="15.12.1">
+<h3 data-number="15.12.1" class="anchored" data-anchor-id="网络小说作者"><span class="header-section-number">15.12.1</span> 网络小说作者</h3>
+<p>一位网络小说作者已经有四十万字作品和少量收入。她的作品本身就是一种内容杠杆——一次创作，持续被阅读。但目前她的杠杆效果有限，可能因为：分发渠道单一（只在一个平台发布）、内容生命力有限（读者只在连载期间阅读）、没有形成可复用的IP。她可以探索的杠杆方向包括：多平台分发、建立读者社群、开发衍生内容。但前提是验证什么内容真正有持续需求。</p>
+</section>
+<section id="高能力低回报员工" class="level3" data-number="15.12.2">
+<h3 data-number="15.12.2" class="anchored" data-anchor-id="高能力低回报员工"><span class="header-section-number">15.12.2</span> 高能力低回报员工</h3>
+<p>一位技术能力很强的员工，承担大量核心工作但收入提升有限。他的困境部分源于缺乏杠杆——他的产出与工作时间严格绑定。他可能建设的杠杆包括：把技术方案模板化（系统杠杆），使同样的方案可以被多个项目复用；把经验写成文档或培训内容（内容杠杆），使知识不依赖他的在场；争取带团队的机会（人力杠杆），通过他人放大产出。但首先需要在当前赛局中识别哪些杠杆是被允许和有回报的。</p>
+</section>
+</section>
+<section id="诊断问题" class="level2" data-number="15.13">
+<h2 data-number="15.13" class="anchored" data-anchor-id="诊断问题"><span class="header-section-number">15.13</span> 诊断问题</h2>
+<ol type="1">
+<li>你的产出是否与即时劳动绑定——停下来就没有？</li>
+<li>你是否有任何”一次投入，多次结果”的放大关系？</li>
+<li>你目前使用哪些杠杆载体？它们是否在产生实际的放大效果？</li>
+<li>你的杠杆是否经过价值验证——放大的对象是否真的有价值？</li>
+<li>你的杠杆的维护成本是多少？是否在可持续范围内？</li>
+<li>你的杠杆是否集中在单一载体或平台上？有没有替代？</li>
+<li>你使用的杠杆载体，所有权和控制权在谁手中？</li>
+<li>你的杠杆是在放大正确方向，还是在放大错误方向？</li>
+</ol>
+</section>
+<section id="常见错误" class="level2" data-number="15.14">
+<h2 data-number="15.14" class="anchored" data-anchor-id="常见错误"><span class="header-section-number">15.14</span> 常见错误</h2>
+<p><strong>错误一：把资本等同于杠杆。</strong> 有积蓄不等于有杠杆。资本只有被投入并产生放大效果时，才转化为杠杆。</p>
+<p><strong>错误二：在没有验证价值之前就投入杠杆。</strong> 杠杆放大的是已有趋势。如果方向错误，杠杆只会加速失败。先小规模验证，再放大。</p>
+<p><strong>错误三：忽视杠杆的维护成本。</strong> 杠杆不是建成后就一劳永逸。技术需要维护，内容需要更新，系统需要适应。忽视维护成本会导致杠杆逐渐失效。</p>
+<p><strong>错误四：杠杆集中在单一载体上。</strong> 所有收入依赖一个平台、一个产品、一个客户。当这个载体失效时，整个杠杆系统崩溃。需要建立替代和缓冲。</p>
+<p><strong>错误五：把工具等同于杠杆。</strong> 有很多工具、很多平台账号不等于有杠杆。工具只有被使用并产生放大效果时，才是杠杆。</p>
+</section>
+<section id="与全书其他模块的接口" class="level2" data-number="15.15">
+<h2 data-number="15.15" class="anchored" data-anchor-id="与全书其他模块的接口"><span class="header-section-number">15.15</span> 与全书其他模块的接口</h2>
+<p>杠杆是扩张（Expansion）模块的第一层，位于积累（Accumulation）之上。它的输入来自资本——资本被投入以产生杠杆；它的输出是”产出与劳动脱钩”，为组织、位置和影响的<strong>建设</strong>提供基础。</p>
+<p>杠杆与能力的关系是：能力的外化（流程、工具、系统）是技术杠杆和系统杠杆的来源。能力越强，可投入杠杆建设的资源越多。</p>
+<p>杠杆与价值转化的关系是：杠杆放大的是已验证的价值。如果创造和获取没有完成，杠杆就没有可放大的对象。</p>
+<p>杠杆与统筹的关系是：统筹管理杠杆的优先级——先建设什么杠杆、投入多少资源、怎样管理风险。</p>
+</section>
+<section id="本章记忆压缩" class="level2" data-number="15.16">
+<h2 data-number="15.16" class="anchored" data-anchor-id="本章记忆压缩"><span class="header-section-number">15.16</span> 本章记忆压缩</h2>
+<section id="生成链" class="level3" data-number="15.16.1">
+<h3 data-number="15.16.1" class="anchored" data-anchor-id="生成链"><span class="header-section-number">15.16.1</span> 生成链</h3>
+<pre class="text"><code>可投入存量（资本、技能、内容）
+→ 选择放大载体（技术/内容/资本/媒体/人力/系统/制度）
+→ 投入并建立放大关系
+→ 一次投入产生多次或持续结果
+→ 杠杆成立
+→ 维护或衰减</code></pre>
+</section>
+<section id="边界" class="level3" data-number="15.16.2">
+<h3 data-number="15.16.2" class="anchored" data-anchor-id="边界"><span class="header-section-number">15.16.2</span> 边界</h3>
+<pre class="text"><code>杠杆 ≠ 资本（放大关系 vs 可投入存量）
+杠杆 ≠ 效率（非线性放大 vs 单位产出提升）
+杠杆 ≠ 工具（放大效果 vs 载体本身）
+资本 ≠ 杠杆（存量 vs 放大关系）</code></pre>
+</section>
+<section id="最短记忆句" class="level3" data-number="15.16.3">
+<h3 data-number="15.16.3" class="anchored" data-anchor-id="最短记忆句"><span class="header-section-number">15.16.3</span> 最短记忆句</h3>
+<blockquote class="blockquote">
+<p>杠杆是投入与结果之间的放大关系——一次投入产生多次结果，使产出脱离即时劳动的线性上限；七类载体（技术、内容、资本、媒体、人力、系统、制度）是杠杆的载体，但不是杠杆本身；杠杆放大正确也放大错误，需要先验证价值，再投入放大。</p>
+</blockquote>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/liamamilin\.github\.io\/Personal-Reality-Development-Scaffold\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./chapter-13-accumulation.html" class="pagination-link" aria-label="积累——怎样让本轮结果进入下一轮起点（Accumulation: How to Make This Round's Results Enter the Next Round's Starting Point）">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">积累——怎样让本轮结果进入下一轮起点（Accumulation: How to Make This Round’s Results Enter the Next Round’s Starting Point）</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./chapter-15-organization.html" class="pagination-link" aria-label="组织——怎样把多人变成持续集体行动（Organization: How to Turn Multiple Actors into Sustained Collective Action）">
+        <span class="nav-page-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">组织——怎样把多人变成持续集体行动（Organization: How to Turn Multiple Actors into Sustained Collective Action）</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
