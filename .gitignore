@@ -1,0 +1,31 @@
+# Quarto output
+.quarto/
+_book/
+docs/
+*.html
+*.pdf
+*.epub
+
+# R/RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary
+*.tmp
+*.bak
+
+# Agent pack (internal project files)
+personal-reality-development-ebook-agent-pack/
