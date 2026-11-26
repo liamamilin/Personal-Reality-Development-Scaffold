@@ -132,6 +132,10 @@ title: "福祉——生活是否真的过得更好（Wellbeing: Is Life Actually
 
 外部成果是福祉的工具条件，不是福祉本身。工具好不好，取决于它怎样进入生活。
 
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch32-lens"></div>
+:::
+
 ## 现实表现
 
 ### 福祉良好时
@@ -241,3 +245,8 @@ title: "福祉——生活是否真的过得更好（Wellbeing: Is Life Actually
 ### 最短记忆句
 
 > 福祉是生活总体是否良好的评价——身体、心理、关系和日常生活的运行质量共同决定；外部成果不自动改善福祉，取决于它怎样进入生活。
+
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch32-sim"></div>
+:::
+

@@ -152,6 +152,10 @@ title: "外部资本——财力、网络与声誉（External Capital: Financial
 
 品牌是多种资本组合的外部标识，不是独立的资本类型。品牌的强度取决于背后资本组合的强度。
 
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch24-lens"></div>
+:::
+
 ## 现实表现
 
 ### 外部资本充足时
@@ -265,3 +269,8 @@ title: "外部资本——财力、网络与声誉（External Capital: Financial
 ### 最短记忆句
 
 > 外部资本是存在于个人与外部世界关系中的可调用存量，包括财力（可调动经济资源）、网络（可调用社会结构）和声誉（他人稳定预期）；财力不等于财富（可调动部分 vs 总体状态），关系不等于网络（具体联系 vs 结构），声誉不等于地位（行为预期 vs 群体排序）；品牌是资本组合的外部标识，不是独立资本；外部资本依赖环境承认，需要关注可迁移性。
+
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch24-step"></div>
+:::
+

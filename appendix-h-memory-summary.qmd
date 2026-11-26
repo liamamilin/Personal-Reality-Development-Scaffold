@@ -2,8 +2,6 @@
 title: "最短记忆总表（Shortest Memory Summary）"
 ---
 
-# 附录 H 最短记忆总表 {.unnumbered}
-
 每章一句最短记忆，四十三章构成全书骨架。当你忘记整本书时，记住这些句子。
 
 ---

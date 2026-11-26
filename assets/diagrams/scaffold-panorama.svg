@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="个人现实发展脚手架九部全景图">
+  <rect width="960" height="320" rx="14" fill="#ffffff"/>
+  <text x="480" y="34" text-anchor="middle" fill="#0f172a" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="19" font-weight="700">个人现实发展全景图：从场域与赛局到结构成果与人生评价</text>
+  <defs>
+    <marker id="apr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0d9488"/>
+    </marker>
+  </defs>
+
+  <rect x="24" y="68" width="204" height="174" rx="12" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.8"/>
+  <text x="126" y="96" text-anchor="middle" fill="#0f766e" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="700">1. 环境与个人底盘</text>
+  <text x="126" y="126" text-anchor="middle" fill="#334155" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12">场域 · 赛局 · 选局</text>
+  <text x="126" y="152" text-anchor="middle" fill="#334155" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12">存续 · 认知 · 能动</text>
+  <text x="126" y="178" text-anchor="middle" fill="#334155" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12">能力 · 统筹</text>
+  <text x="126" y="220" text-anchor="middle" fill="#0f766e" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="700">第 1–2 部（Ch 03–10）</text>
+
+  <line x1="228" y1="155" x2="254" y2="155" stroke="#0d9488" stroke-width="2" marker-end="url(#apr)"/>
+
+  <rect x="260" y="68" width="204" height="174" rx="12" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="362" y="96" text-anchor="middle" fill="#0369a1" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="700">2. 转化、扩张与动力</text>
+  <text x="362" y="126" text-anchor="middle" fill="#334155" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12">创造 → 获取 → 积累</text>
+  <text x="362" y="152" text-anchor="middle" fill="#334155" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12">杠杆 · 组织 · 位置 · 影响</text>
+  <text x="362" y="178" text-anchor="middle" fill="#334155" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12">战略互动 · 时间与窗口</text>
+  <text x="362" y="220" text-anchor="middle" fill="#0369a1" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="700">第 3–5 部（Ch 11–21）</text>
+
+  <line x1="464" y1="155" x2="490" y2="155" stroke="#0d9488" stroke-width="2" marker-end="url(#apr)"/>
+
+  <rect x="496" y="68" width="204" height="174" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+  <text x="598" y="96" text-anchor="middle" fill="#6d28d9" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="700">3. 资本与结构成果</text>
+  <text x="598" y="126" text-anchor="middle" fill="#334155" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12">内生 · 外部 · 外化资本</text>
+  <text x="598" y="152" text-anchor="middle" fill="#334155" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12">安全 · 事业 · 财富</text>
+  <text x="598" y="178" text-anchor="middle" fill="#334155" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12">地位 · 权力</text>
+  <text x="598" y="220" text-anchor="middle" fill="#6d28d9" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="700">第 6–7 部（Ch 22–31）</text>
+
+  <line x1="700" y1="155" x2="726" y2="155" stroke="#0d9488" stroke-width="2" marker-end="url(#apr)"/>
+
+  <rect x="732" y="68" width="204" height="174" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+  <text x="834" y="96" text-anchor="middle" fill="#b45309" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="700">4. 人生评价与诊断</text>
+  <text x="834" y="126" text-anchor="middle" fill="#334155" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12">福祉 · 自主 · 意义 · 尊严</text>
+  <text x="834" y="152" text-anchor="middle" fill="#334155" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12">瓶颈 / 赛局 / 资本诊断</text>
+  <text x="834" y="178" text-anchor="middle" fill="#334155" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12">人生组合与长期复盘</text>
+  <text x="834" y="220" text-anchor="middle" fill="#b45309" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="700">第 8–9 部（Ch 32–43）</text>
+
+  <rect x="24" y="264" width="912" height="34" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="480" y="286" text-anchor="middle" fill="#334155" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600">核心闭环：结果反哺资本，资本改写下一轮选局权，所有成果最终接受福祉、自主、意义与尊严四把尺子检验</text>
+</svg>

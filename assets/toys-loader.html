@@ -1,0 +1,18 @@
+<script src="assets/toys/core.js"></script>
+<script src="assets/toys/parts1_3.js"></script>
+<script src="assets/toys/parts4_6.js"></script>
+<script src="assets/toys/parts7_9.js"></script>
+<script>
+  (function () {
+    function boot() {
+      if (window.ScaffoldToys && typeof window.ScaffoldToys.mountAll === 'function') {
+        window.ScaffoldToys.mountAll(document);
+      }
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', boot);
+    } else {
+      boot();
+    }
+  })();
+</script>

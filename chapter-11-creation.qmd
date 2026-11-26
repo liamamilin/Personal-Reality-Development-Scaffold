@@ -135,6 +135,10 @@ title: "创造——从忙碌和产出到真实价值（Creation: From Busyness 
 
 能力是潜在生产力，创造是生产力进入现实。
 
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch11-lens"></div>
+:::
+
 ## 现实表现
 
 ### 创造充分时
@@ -243,3 +247,8 @@ title: "创造——从忙碌和产出到真实价值（Creation: From Busyness 
 ### 最短记忆句
 
 > 创造是使某个主体的现实状态得到可观察改善的行动过程；产出只是材料，能力只是潜能，只有当产出通过可用性验证、真正改善了某个主体的现实时，创造才成立。
+
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch11-sim"></div>
+:::
+

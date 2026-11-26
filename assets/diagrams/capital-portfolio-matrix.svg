@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="三维资本组合与五项结构成果映射图">
+  <rect width="960" height="280" rx="14" fill="#ffffff"/>
+  <text x="480" y="34" text-anchor="middle" fill="#0f172a" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="19" font-weight="700">三维资本组合（第 6 部）→ 五项结构成果（第 7 部）与四项评价（第 8 部）</text>
+
+  <g font-family="-apple-system, 'PingFang SC', sans-serif">
+    <rect x="24" y="64" width="292" height="190" rx="12" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.8"/>
+    <text x="44" y="92" fill="#0f766e" font-size="13.5" font-weight="700">三维资本存量（可再投入）</text>
+    <text x="44" y="124" fill="#1e293b" font-size="12">• 内生资本：生机 · 知识 · 技能</text>
+    <text x="44" y="152" fill="#1e293b" font-size="12">• 外部资本：财力 · 网络 · 声誉</text>
+    <text x="44" y="180" fill="#1e293b" font-size="12">• 外化资本：结构（产品/代码）· 权利</text>
+    <text x="44" y="232" fill="#0f766e" font-size="11.5" font-weight="700">核心：资本不是消费余额，而是复利起点</text>
+
+    <rect x="334" y="64" width="292" height="190" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8"/>
+    <text x="354" y="92" fill="#6d28d9" font-size="13.5" font-weight="700">五项结构成果（现实格局）</text>
+    <text x="354" y="120" fill="#1e293b" font-size="12">• 安全（Security）：失败不出局</text>
+    <text x="354" y="144" fill="#1e293b" font-size="12">• 事业（Career）：稳定价值引擎</text>
+    <text x="354" y="168" fill="#1e293b" font-size="12">• 财富（Wealth）：经济控制状态</text>
+    <text x="354" y="192" fill="#1e293b" font-size="12">• 地位 &amp; 权力：认可排序与规则影响</text>
+    <text x="354" y="232" fill="#6d28d9" font-size="11.5" font-weight="700">核心：配置组合，而非单一指标狂飙</text>
+
+    <rect x="644" y="64" width="292" height="190" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+    <text x="664" y="92" fill="#b45309" font-size="13.5" font-weight="700">四项人生评价（终极尺子）</text>
+    <text x="664" y="124" fill="#1e293b" font-size="12">• 福祉（Wellbeing）：真的过得更好吗</text>
+    <text x="664" y="152" fill="#1e293b" font-size="12">• 自主（Autonomy）：能否拒绝与退出</text>
+    <text x="664" y="180" fill="#1e293b" font-size="12">• 意义（Meaning）：为何值得投入</text>
+    <text x="664" y="208" fill="#1e293b" font-size="12">• 尊严（Dignity）：不可交易的底线</text>
+    <text x="664" y="232" fill="#b45309" font-size="11.5" font-weight="700">核心：结构成果必须服务于活生生的人</text>
+  </g>
+</svg>

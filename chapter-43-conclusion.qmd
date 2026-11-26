@@ -36,6 +36,10 @@ title: "成为自己生活的真实行动主体（Becoming the Real Actor of You
 
 **框架不能决定你的方向**。框架帮你分析选项和代价，但"什么值得追求"这个问题只有你自己能回答。框架不预设答案——它不告诉你应该追求财富还是自由，应该建设事业还是照顾家庭。这些选择是你的。
 
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch43-lens"></div>
+:::
+
 ## 你现在可以做什么
 
 如果你读完了整本书，你现在可以做以下几件事。
@@ -141,3 +145,8 @@ title: "成为自己生活的真实行动主体（Becoming the Real Actor of You
 看得更清楚之后，你知道该做什么。
 
 然后，去做。
+
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch43-sim"></div>
+:::
+

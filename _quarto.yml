@@ -1,12 +1,23 @@
 project:
   type: book
+  output-dir: _book
+  resources:
+    - "assets/toys/**"
+    - "assets/diagrams/**"
 
 book:
   title: "个人现实发展脚手架"
   subtitle: "Personal Reality Development Scaffold"
   author: "Milin"
-  date: "2026-07-30"
+  date: today
   site-url: "https://liamamilin.github.io/Personal-Reality-Development-Scaffold/"
+  description: "一套系统化的个人现实发展脚手架：从场域、赛局、个人底盘、价值转化、杠杆扩张、时间动力、三维资本，到五项结构成果与四项人生评价。"
+  cover-image: assets/cover.svg
+  favicon: assets/favicon.svg
+  sidebar:
+    style: docked
+    search: true
+    collapse-level: 2
   chapters:
     - index.qmd
     - part: "导论"
@@ -72,6 +83,8 @@ book:
         - chapter-41-career-transition.qmd
         - chapter-42-relationships.qmd
     - chapter-43-conclusion.qmd
+    - references.qmd
+  appendices:
     - appendix-a-terminology.qmd
     - appendix-b-boundary-index.qmd
     - appendix-c-diagnosis-table.qmd
@@ -80,7 +93,6 @@ book:
     - appendix-f-capital-inventory.qmd
     - appendix-g-time-review.qmd
     - appendix-h-memory-summary.qmd
-    - references.qmd
   search: true
   page-navigation: true
   reader-mode: true
@@ -92,6 +104,10 @@ format:
     theme:
       light: cosmo
       dark: darkly
+    css:
+      - assets/custom.css
+      - assets/toys.css
+    include-after-body: assets/toys-loader.html
     toc: true
     toc-depth: 3
     number-sections: true

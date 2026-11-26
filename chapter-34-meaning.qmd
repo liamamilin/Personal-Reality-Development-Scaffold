@@ -125,6 +125,10 @@ title: "意义——为什么这条路值得投入（Meaning: Why This Path Is W
 
 把意义绑定在宏大使命上，会让大多数人在日常生活中找不到意义。意义是评价，不是成就。
 
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch34-lens"></div>
+:::
+
 ## 现实表现
 
 ### 意义充足时
@@ -244,3 +248,8 @@ title: "意义——为什么这条路值得投入（Meaning: Why This Path Is W
 ### 最短记忆句
 
 > 意义是对整体生活是否值得的评价——创造、关系、照护、探索和贡献是五个常见来源；意义不等于方向，不需要宏大，可以变化，最终由主体自己判断。
+
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch34-sim"></div>
+:::
+

@@ -259,6 +259,10 @@ title: "权力——改变资源、准入、决策和规则的能力（Power: Th
 
 失去合法性，权力需要持续使用强制力来维持——成本极高，且最终可能崩溃。
 
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch31-lens"></div>
+:::
+
 ## 权力的正当性边界
 
 权力必须接受审查。不受审查的权力趋向滥用。
@@ -467,3 +471,8 @@ title: "权力——改变资源、准入、决策和规则的能力（Power: Th
 ### 最短记忆句
 
 > 权力是改变资源、准入、决策和规则的能力，分六层，需持续支撑，必须接受正当性审查。
+
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch31-sim"></div>
+:::
+

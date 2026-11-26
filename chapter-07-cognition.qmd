@@ -119,6 +119,10 @@ title: "认知——形成可用于行动的现实模型（Cognition: Building A
 
 两者容易混淆，因为在实际决策中它们总是一起出现。但它们的来源不同：认知来自对现实的建模，方向来自价值判断。一个认知准确的人可能方向错误（看清了现实但追求了不值得的东西），一个方向正确的人可能认知不足（知道什么值得追求但不了解现实约束）。
 
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch07-lens"></div>
+:::
+
 ## 现实表现
 
 ### 认知充分时
@@ -218,3 +222,8 @@ title: "认知——形成可用于行动的现实模型（Cognition: Building A
 ### 最短记忆句
 
 > 认知是形成和运用现实模型的过程——理解自我、他人、场域、赛局和因果关系，并据此做出可用于行动的判断。
+
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch07-sim"></div>
+:::
+

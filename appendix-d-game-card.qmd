@@ -1,5 +1,5 @@
 ---
-title: "附录 D 赛局卡（Appendix D: Game Card）"
+title: "赛局卡（Appendix D: Game Card）"
 ---
 
 赛局卡是分析具体赛局结构的模板。当你考虑进入、评估或退出一个赛局时，填写此卡。每个字段请尽量具体，避免模糊描述。
@@ -20,7 +20,7 @@ title: "附录 D 赛局卡（Appendix D: Game Card）"
 
 ## 二、八要素分析
 
-### 1. 准入（Access）
+### 准入（Access）
 
 > 谁能进入这个赛局？
 
@@ -33,7 +33,7 @@ title: "附录 D 赛局卡（Appendix D: Game Card）"
 填写：
 ```
 
-### 2. 目标（Goal）
+### 目标（Goal）
 
 > 这个赛局围绕什么结果组织？
 
@@ -45,7 +45,7 @@ title: "附录 D 赛局卡（Appendix D: Game Card）"
 填写：
 ```
 
-### 3. 玩家（Players）
+### 玩家（Players）
 
 > 谁是这个赛局中的长期参与者？
 
@@ -58,7 +58,7 @@ title: "附录 D 赛局卡（Appendix D: Game Card）"
 填写：
 ```
 
-### 4. 规则（Rules）
+### 规则（Rules）
 
 > 什么行动被允许，什么被禁止？
 
@@ -72,7 +72,7 @@ title: "附录 D 赛局卡（Appendix D: Game Card）"
 填写：
 ```
 
-### 5. 计分（Scoring）
+### 计分（Scoring）
 
 > 怎样衡量成功？
 
@@ -85,7 +85,7 @@ title: "附录 D 赛局卡（Appendix D: Game Card）"
 填写：
 ```
 
-### 6. 分配（Distribution）
+### 分配（Distribution）
 
 > 回报怎样在玩家之间分配？
 
@@ -98,7 +98,7 @@ title: "附录 D 赛局卡（Appendix D: Game Card）"
 填写：
 ```
 
-### 7. 流动（Mobility）
+### 流动（Mobility）
 
 > 位置怎样变化？
 
@@ -111,7 +111,7 @@ title: "附录 D 赛局卡（Appendix D: Game Card）"
 填写：
 ```
 
-### 8. 退出（Exit）
+### 退出（Exit）
 
 > 怎样离开这个赛局？
 
@@ -132,7 +132,7 @@ title: "附录 D 赛局卡（Appendix D: Game Card）"
 
 每项用"通过 / 部分通过 / 不通过"标记，并附简要说明。
 
-### 1. 价值检查
+### 价值检查
 
 > 这个赛局是否产生真实价值？
 
@@ -143,7 +143,7 @@ title: "附录 D 赛局卡（Appendix D: Game Card）"
 填写：
 ```
 
-### 2. 适配检查
+### 适配检查
 
 > 我的能力和资本是否适配这个赛局？
 
@@ -154,7 +154,7 @@ title: "附录 D 赛局卡（Appendix D: Game Card）"
 填写：
 ```
 
-### 3. 增长检查
+### 增长检查
 
 > 这个赛局是否有增长空间？
 
@@ -165,7 +165,7 @@ title: "附录 D 赛局卡（Appendix D: Game Card）"
 填写：
 ```
 
-### 4. 准入检查
+### 准入检查
 
 > 我能否进入？准入条件是否稳定？
 
@@ -176,7 +176,7 @@ title: "附录 D 赛局卡（Appendix D: Game Card）"
 填写：
 ```
 
-### 5. 获取检查
+### 获取检查
 
 > 我创造的价值中，有多少能真正回到我手中？
 
@@ -187,7 +187,7 @@ title: "附录 D 赛局卡（Appendix D: Game Card）"
 填写：
 ```
 
-### 6. 积累检查
+### 积累检查
 
 > 我在这个赛局中的产出能否转化为下一轮的资本存量？
 
@@ -198,7 +198,7 @@ title: "附录 D 赛局卡（Appendix D: Game Card）"
 填写：
 ```
 
-### 7. 风险检查
+### 风险检查
 
 > 我能否承受这个赛局的主要风险？
 
@@ -209,7 +209,7 @@ title: "附录 D 赛局卡（Appendix D: Game Card）"
 填写：
 ```
 
-### 8. 退出检查
+### 退出检查
 
 > 如果情况变差，我能否以可承受的成本退出？
 

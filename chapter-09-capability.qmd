@@ -157,6 +157,10 @@ title: "能力——从知识和技能到稳定交付（Capability: From Knowled
 
 没有外部验证的"能力"，只是自我感觉。
 
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch09-lens"></div>
+:::
+
 ## 迁移性
 
 能力的另一个重要维度是**迁移性**——能力是否能在不同情境中发挥。
@@ -263,3 +267,8 @@ title: "能力——从知识和技能到稳定交付（Capability: From Knowled
 ### 最短记忆句
 
 > 能力是整合知识、技能、判断、工具和情境，在真实条件下稳定解决问题并接受外部验证的主体条件。
+
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch09-sim"></div>
+:::
+

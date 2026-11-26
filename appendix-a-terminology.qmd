@@ -1,5 +1,5 @@
 ---
-title: "附录 A 完整术语表（Appendix A: Complete Terminology Table）"
+title: "完整术语表（Appendix A: Complete Terminology Table）"
 ---
 
 本表收录全书冻结术语，按模块分组排列。每个术语附英文锚点、所属模块与简要定义。

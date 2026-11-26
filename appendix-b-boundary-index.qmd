@@ -1,5 +1,5 @@
 ---
-title: "附录 B 概念边界索引（Appendix B: Concept Boundary Index）"
+title: "概念边界索引（Appendix B: Concept Boundary Index）"
 ---
 
 本索引收录全书所有关键概念边界，按模块分组排列。每条边界说明两个概念的区别、常见混淆原因及对应章节。

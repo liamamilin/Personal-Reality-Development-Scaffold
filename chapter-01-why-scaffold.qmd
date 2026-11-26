@@ -91,7 +91,7 @@ title: "个人现实发展为什么需要脚手架（Why Personal Reality Develo
 
 这七种节点类型不是彼此独立的模块，而是一个相互连接的系统。
 
-### 1. 环境（Environment）
+### 环境（Environment）
 
 环境是我们行动的外部上下文。它包括两个层面：
 
@@ -100,7 +100,7 @@ title: "个人现实发展为什么需要脚手架（Why Personal Reality Develo
 
 环境决定了能力到结果的转换率。同一个能力，在不同的场域和赛局中，回报可以差异巨大。
 
-### 2. 个人系统（Personal System）
+### 个人系统（Personal System）
 
 主体是我们行动的内在基础。它包括：
 
@@ -112,7 +112,7 @@ title: "个人现实发展为什么需要脚手架（Why Personal Reality Develo
 
 主体不是固定不变的。它是可以建设的，也是有极限的。在主体不稳定时，一切发展都无从谈起。
 
-### 3. 价值转化（Value Conversion）
+### 价值转化（Value Conversion）
 
 价值转化是能力变成回报的过程。它包括三个阶段：
 
@@ -122,7 +122,7 @@ title: "个人现实发展为什么需要脚手架（Why Personal Reality Develo
 
 这三个阶段之间存在两个关键断层：能力不等于创造，创造不等于获取，获取不等于积累。很多人卡在第一个断层——有能力但没有形成真实价值。更多人卡在第二个断层——创造了价值但没有获取相称的回报。
 
-### 4. 扩张（Expansion）
+### 扩张（Expansion）
 
 扩张是突破个人时间上限的过程。它包括：
 
@@ -133,7 +133,7 @@ title: "个人现实发展为什么需要脚手架（Why Personal Reality Develo
 
 没有扩张，个人发展就会被时间锁死——收入永远与劳动时间一对一绑定。
 
-### 5. 运行动力（Dynamics）
+### 运行动力（Dynamics）
 
 运行动力贯穿整个系统。它包括：
 
@@ -143,7 +143,7 @@ title: "个人现实发展为什么需要脚手架（Why Personal Reality Develo
 
 现实不是静态的清单，而是动态的系统。其他行动者的反应和时间的流逝，会改变所有结构。
 
-### 6. 资本存量（Capital）
+### 资本存量（Capital）
 
 资本是过去行动留下的、可以持续使用的存量。它包括八种类型：
 
@@ -153,7 +153,7 @@ title: "个人现实发展为什么需要脚手架（Why Personal Reality Develo
 
 资本是下一轮行动的起点。没有资本积累，每一轮都要从零开始。
 
-### 7. 结构成果与人生评价（Outcomes & Evaluation）
+### 结构成果与人生评价（Outcomes & Evaluation）
 
 结构成果是发展过程最终形成的稳定状态：
 
@@ -187,6 +187,10 @@ title: "个人现实发展为什么需要脚手架（Why Personal Reality Develo
 ```
 
 这个分析不是要给出具体建议——那是后面章节的任务。它要展示的是：当我们用脚手架来看问题时，"她需要更努力"这种解释就显得过于简单了。她的瓶颈可能在场域选择上，可能在赛局结构上，可能在价值获取上，也可能在资本积累上。不同的瓶颈，需要完全不同的应对策略。
+
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch01-lens"></div>
+:::
 
 ## 跨领域短例
 
@@ -260,3 +264,8 @@ title: "个人现实发展为什么需要脚手架（Why Personal Reality Develo
 ### 最短记忆句
 
 > 现实结果不是单一品质的产物，而是环境、主体、价值转化、扩张、互动、资本和评价共同生成的系统结果。
+
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch01-sim"></div>
+:::
+

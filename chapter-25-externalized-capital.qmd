@@ -146,6 +146,10 @@ title: "外化资本——结构与权利（Externalized Capital: Structure and 
 
 能力是内化的，外化资本是外化的。能力依赖个人在场，外化资本不依赖个人在场。
 
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch25-lens"></div>
+:::
+
 ## 现实表现
 
 ### 外化资本充足时
@@ -260,3 +264,8 @@ title: "外化资本——结构与权利（Externalized Capital: Structure and 
 ### 最短记忆句
 
 > 外化资本是个人能力外化后形成的、不依赖个人持续在场的持久存量，包括结构（代码、流程、数据、渠道、内容、组织机制）和权利（所有权、资格、许可、身份、合同请求权）两种形态；结构资本是沉淀的结果，不是正在运行的组织过程或合作过程；权利资本是个人在制度中取得的具体可执行主张，不是制度本身；完整的权利资本需要同时具备正式合法性（制度承认）和社会合法性（社会认可）。
+
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch25-step"></div>
+:::
+

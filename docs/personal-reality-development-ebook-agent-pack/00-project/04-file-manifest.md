@@ -1,0 +1,32 @@
+# File Manifest
+
+- `00-project/00-README.md`
+- `00-project/01-book-brief.md`
+- `00-project/02-book-principles.md`
+- `00-project/03-deliverables.md`
+- `01-baseline/01-theory-baseline.md`
+- `01-baseline/02-architecture-map.md`
+- `01-baseline/03-terms-and-boundaries.md`
+- `01-baseline/04-framework-memory-map.md`
+- `02-outline/01-table-of-contents.md`
+- `02-outline/02-part-logic.md`
+- `03-chapter-briefs/00-introduction-and-overview.md`
+- `03-chapter-briefs/01-environment.md`
+- `03-chapter-briefs/02-personal-system.md`
+- `03-chapter-briefs/03-value-conversion.md`
+- `03-chapter-briefs/04-expansion.md`
+- `03-chapter-briefs/05-dynamics.md`
+- `03-chapter-briefs/06-capital.md`
+- `03-chapter-briefs/07-outcomes-and-evaluation.md`
+- `03-chapter-briefs/08-application.md`
+- `04-writing/01-chapter-template.md`
+- `04-writing/02-style-guide.md`
+- `04-writing/03-definition-card-template.md`
+- `05-cases/01-case-library.md`
+- `05-cases/02-case-routing-template.md`
+- `06-workflow/01-agent-workflow.md`
+- `06-workflow/02-agent-prompt.md`
+- `06-workflow/03-version-control.md`
+- `07-qa/01-quality-checklist.md`
+- `07-qa/02-global-review-protocol.md`
+- `07-qa/03-open-questions.md`

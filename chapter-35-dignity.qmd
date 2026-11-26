@@ -120,6 +120,10 @@ title: "尊严——不能被其他收益任意补偿的底线（Dignity: The Fl
 
 这不是说财富、意义和集体目标不重要。而是说，它们的重要性不能覆盖尊严的底线。当它们与尊严冲突时，应该调整的是它们，而不是尊严。
 
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch35-lens"></div>
+:::
+
 ## 现实表现
 
 ### 尊严被保护时
@@ -241,3 +245,8 @@ title: "尊严——不能被其他收益任意补偿的底线（Dignity: The Fl
 ### 最短记忆句
 
 > 尊严是人的基本地位，不可被其他收益任意补偿，不可被集体目标正当化地突破；它不是最大化指标，而是底线——不论财富、意义或大局多么重要，都不应该以尊严为代价。
+
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch35-sim"></div>
+:::
+

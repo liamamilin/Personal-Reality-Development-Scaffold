@@ -1,0 +1,44 @@
+/* ==========================================================================
+   Personal Reality Development Scaffold — Editorial Theme Stylesheet
+   ========================================================================== */
+:root {
+  --pr-accent: #0d9488;
+  --pr-sky: #0284c7;
+  --pr-border: #e2e8f0;
+  --pr-text: #1e293b;
+  --pr-muted: #475569;
+  --pr-quote-bg: #f0fdfa;
+  --pr-table-head: #f1f5f9;
+  --pr-table-stripe: #f8fafc;
+  --pr-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+}
+body.quarto-dark {
+  --pr-accent: #2dd4bf;
+  --pr-sky: #38bdf8;
+  --pr-border: #334155;
+  --pr-text: #e2e8f0;
+  --pr-muted: #94a3b8;
+  --pr-quote-bg: rgba(30, 41, 59, 0.72);
+  --pr-table-head: #1e293b;
+  --pr-table-stripe: rgba(30, 41, 59, 0.45);
+  --pr-shadow: 0 6px 22px rgba(0, 0, 0, 0.34);
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", sans-serif;
+  line-height: 1.78;
+  -webkit-font-smoothing: antialiased;
+}
+main.content { max-width: 820px; }
+main.content h2 { margin-top: 2.2rem; margin-bottom: 0.85rem; padding-bottom: 0.4rem; border-bottom: 1.5px solid var(--pr-border); font-weight: 700; }
+main.content h3 { margin-top: 1.6rem; margin-bottom: 0.55rem; color: var(--pr-accent); font-weight: 700; }
+blockquote { margin: 1.25rem 0; padding: 0.9rem 1.2rem; border-left: 4px solid var(--pr-accent); background: var(--pr-quote-bg); border-radius: 0 8px 8px 0; }
+table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 1.2rem 0 1.4rem; border: 1px solid var(--pr-border); border-radius: 10px; overflow: hidden; font-size: 0.92rem; }
+table thead th { background: var(--pr-table-head); font-weight: 650; text-align: left; padding: 0.65rem 0.85rem; border-bottom: 1.5px solid var(--pr-border); }
+table tbody td { padding: 0.58rem 0.85rem; border-bottom: 1px solid var(--pr-border); vertical-align: top; }
+table tbody tr:last-child td { border-bottom: none; }
+table tbody tr:nth-child(even) { background: var(--pr-table-stripe); }
+img[src*="assets/diagrams/"], .quarto-figure img[src*="assets/diagrams/"] {
+  display: block; width: 100%; height: auto; margin: 1.25rem auto; border-radius: 12px;
+  border: 1px solid var(--pr-border); box-shadow: var(--pr-shadow); background: #ffffff;
+}
+.quarto-cover-image { border-radius: 14px; box-shadow: 0 14px 36px rgba(15, 23, 42, 0.24); }

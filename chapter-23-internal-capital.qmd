@@ -144,6 +144,10 @@ title: "内生资本——生机、知识与技能（Internal Capital: Vitality,
 
 技能是内化的程序性存量，能力是整合资本、判断和工具稳定解决问题的能力。技能是局部的，能力是整合的。
 
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch23-lens"></div>
+:::
+
 ## 现实表现
 
 ### 内生资本充足时
@@ -256,3 +260,8 @@ title: "内生资本——生机、知识与技能（Internal Capital: Vitality,
 ### 最短记忆句
 
 > 内生资本是存在于个人身体和心智之中、随个人迁移的持久存量，包括生机（运行余量）、知识（可调用表征）和技能（内化程序）三种基本形态；存续是运行底线，生机是发展空间；认知是过程，知识是存量；知识是"知道"，技能是"做到"；技能是局部的，能力是整合的；精力、时间和注意是运行条件，不是独立资本。
+
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch23-step"></div>
+:::
+

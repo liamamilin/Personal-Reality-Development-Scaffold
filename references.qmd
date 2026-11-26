@@ -1,4 +1,10 @@
-# References {.unnumbered}
+# References & Conceptual Lineage {.unnumbered}
+
+本书构建的“场域—赛局—个人底盘—价值转化—三维资本—结构成果—人生评价”脚手架，吸收了社会学、博弈论、系统动力学与发展经济学的多条经典脉络：
+
+- **场域与多维资本**：突破单一货币视角的资本形态分析 [@bourdieu1986forms]。
+- **战略互动、退出与自主**：冲突与博弈中的预期协调 [@schelling1960strategy]，以及通过“退出、发声与忠诚”理解组织位置与个人自主 [@hirschman1970exit]。
+- **发展、系统韧性与福祉**：以实质自由与可行能力衡量发展 [@sen1999development]，结合系统反馈与反脆弱安全边际 [@meadows2008thinking; @taleb2012antifragile]。
 
 ::: {#refs}
 :::

@@ -147,6 +147,10 @@ title: "能动——从知道走向真正发起行动（Agency: From Knowing to 
 
 自主是结构性的——它取决于外部选项和制度安排。能动是功能性的——它取决于主体的行动能力。
 
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch08-lens"></div>
+:::
+
 ## 现实表现
 
 ### 能动充分时
@@ -259,3 +263,8 @@ title: "能动——从知道走向真正发起行动（Agency: From Knowing to 
 ### 最短记忆句
 
 > 能动是推动行动发生的功能——发起、选择、持续、承担和重新启动；它不依赖动机，而依赖可启动的任务和稳定的行动结构。
+
+::: {.content-visible when-format="html"}
+<div data-pr-toy="ch08-sim"></div>
+:::
+
